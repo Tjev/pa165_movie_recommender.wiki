@@ -8,4 +8,4 @@ The web application is a catalogue of movies of different genres. Each movie has
 <img src="https://github.com/Tjev/pa165_movie_recommender/blob/master/images/UseCaseDiagram.png" alt="Use case diagram of the project recommender system" width=400>
 
 ### Main entity classes
-<img src="https://github.com/Tjev/pa165_movie_recommender/blob/master/images/ClassDiagram.png" alt="Class diagram of the project recommender system entity classes" width=400>
+<img src="https://github.com/Tjev/pa165_movie_recommender/blob/master/images/ClassDiagram.png" alt="Class diagram of the project recommender system entity classes" width=250>
